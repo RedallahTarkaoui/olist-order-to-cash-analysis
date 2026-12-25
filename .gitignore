@@ -1,0 +1,6 @@
+# Raw data: download it from Kaggle
+*.csv
+
+# Temporary files
+~$*
+*.tmp
